@@ -57,6 +57,7 @@ public class SecurityConfig {
                                 "/api/auth/register",
                                 "/api-index",
                                 "/actuator/health",
+                                "/actuator/health/**",
                                 "/error"
                         ).permitAll()
 
